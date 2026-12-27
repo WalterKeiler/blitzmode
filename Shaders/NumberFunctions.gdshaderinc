@@ -282,9 +282,9 @@ float DrawNumbers(float xpos, float ypos, vec2 placementPos, float spacing, int 
 	int digitNum = 0;
 	while (float(yard) > 0.1)
 	{
-	    int digit = yard % 10;
-	    yard /= 10;
-	    digits[digitNum] = digit;
+		int digit = yard % 10;
+		yard /= 10;
+		digits[digitNum] = digit;
 		digitNum++;
 	}
 

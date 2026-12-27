@@ -23,20 +23,20 @@ varying vec2 fieldPos;
 
 void vertex()
 {
-    float a,b,c,d,e,f,g,h;
-    a = 0.0;
-    b = 0.0;
-    c = 1.0;
-    d = 1.0;
-    e = float(-yardsLength) *0.5;
-    f = float(-yardsWidth) *0.5;
-    g = float(yardsLength) *0.5;
-    h = float(yardsWidth) *0.5;
+	float a,b,c,d,e,f,g,h;
+	a = 0.0;
+	b = 0.0;
+	c = 1.0;
+	d = 1.0;
+	e = float(-yardsLength) *0.5;
+	f = float(-yardsWidth) *0.5;
+	g = float(yardsLength) *0.5;
+	h = float(yardsWidth) *0.5;
 
 	fieldPos = vec2(
-        e + (UV.x - a) * (g - e) / (c - a),
-        f + (UV.y - b) * (h - f) / (d - b)
-    );
+		e + (UV.x - a) * (g - e) / (c - a),
+		f + (UV.y - b) * (h - f) / (d - b)
+	);
 
 	vec2 worldPos = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xz;
 	fieldPos = useWorldSpace? worldPos : fieldPos;
