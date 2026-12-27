@@ -22,7 +22,7 @@ public partial class PathfindingManager : Node
         Players = GameManager.Instance.players;
     }
 
-    public float QueryZone(Vector3 samplePos, Zone zone, PlayerController ignore, bool noise = true)
+    public float QueryZone(Vector3 samplePos, Zone zone, PlayerController ignore, bool noise = true, int playerID = -10)
     {
         float psdf = PlayerSDF(samplePos, ignore);
         
@@ -46,8 +46,10 @@ public partial class PathfindingManager : Node
         return Mathf.Max(psdf, targetSDF);
     }
     
-    public float QuerySDF(Vector3 samplePos, Vector3 target, PlayerController ignore, bool noise = true)
+    public float QuerySDF(Vector3 samplePos, Vector3 target, PlayerController ignore, bool noise = true, int playerID = -10)
     {
+        
+        
         float tsdf = TargetSDF(samplePos, target);
         float psdf = PlayerSDF(samplePos, ignore);
         
@@ -60,7 +62,7 @@ public partial class PathfindingManager : Node
         return sdf;
     }
 
-    public float QueryBlockSDF(Vector3 samplePos, Vector3 targetA, Vector3 targetB, PlayerController ignore, bool noise = true)
+    public float QueryBlockSDF(Vector3 samplePos, Vector3 targetA, Vector3 targetB, PlayerController ignore, bool noise = true, int playerID = -10)
     {
         float tsdf = Mathf.Min(TargetSDF(samplePos, targetA), sdSegment(samplePos, targetA, targetB));
         float psdf = PlayerSDF(samplePos, ignore);
@@ -72,7 +74,7 @@ public partial class PathfindingManager : Node
         return sdf;
     }
     
-    float PlayerSDF(Vector3 samplePos, PlayerController ignore, bool noise = true)
+    float PlayerSDF(Vector3 samplePos, PlayerController ignore, bool noise = true, int playerID = -10)
     {
         float d = float.MaxValue;
         
