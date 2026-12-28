@@ -401,18 +401,10 @@ public partial class PlayManager : Node
 		
 		float newLos = MathF.Round(Ball.Instance.GlobalPosition.X * 10) / 10;
 		
-		if ((((PlayDirection == 1 && newLos > firstDownLine) || (PlayDirection == -1 && newLos < firstDownLine)) &&
-		     moveLineOfScrimmage) || isKickoff)
-		{
-			if (Mathf.Abs(newLos) >= gm.fieldLength / 2f)
-				newLos = gm.touchBackDistance * -PlayDirection;
-			lineOfScrimmage = newLos;
-			FirstDown();
-		}
-		
 		if ((newLos * PlayDirection >= gm.fieldLength / 2f &&
 		     newLos * PlayDirection <= (gm.fieldLength / 2f) + gm.EndzoneDepth))
 		{
+			GD.Print("In Endzone is EP: " + isExtraPointPlay);
 			if(!isExtraPointPlay)
 			{
 				Touchdown();
@@ -432,6 +424,16 @@ public partial class PlayManager : Node
 				Kickoff();
 				return;
 			}
+		}
+		
+		if ((((PlayDirection == 1 && newLos > firstDownLine) || (PlayDirection == -1 && newLos < firstDownLine)) &&
+		     moveLineOfScrimmage) || isKickoff)
+		{
+			GD.Print("Play ended is Kickoff: " + isKickoff);
+			if (Mathf.Abs(newLos) >= gm.fieldLength / 2f)
+				newLos = gm.touchBackDistance * -PlayDirection;
+			lineOfScrimmage = newLos;
+			FirstDown();
 		}
 		
 		if ((newLos * -PlayDirection >= gm.fieldLength / 2f &&

@@ -224,6 +224,7 @@ public partial class PlayerController : Node3D
 		if(snap) return;
 		init = false;
 		CanAct = false;
+		Sprint(true);
 	}
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 

@@ -103,7 +103,6 @@ public partial class PlaySelectionUIManager : Control
         for (int i = 0; i < off.Length; i++)
         {
             OffencePlays[i] = (Play) ResourceLoader.Load(OffencePlaysPath + off[i]);
-            GD.Print(OffencePlays[i].Name);
         }
         
         string[] def = DirAccess.GetFilesAt(DefencePlaysPath);
