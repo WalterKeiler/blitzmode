@@ -91,6 +91,7 @@ public partial class PlaySelectionUIManager : Control
                 team2InputID = gm.playerInputTeam2[0].PlayerID;
             else
             {
+                GD.Print("AI Team Enabled");
                 AITeam = true;
                 rng = new Random();
             }
@@ -102,6 +103,7 @@ public partial class PlaySelectionUIManager : Control
         for (int i = 0; i < off.Length; i++)
         {
             OffencePlays[i] = (Play) ResourceLoader.Load(OffencePlaysPath + off[i]);
+            GD.Print(OffencePlays[i].Name);
         }
         
         string[] def = DirAccess.GetFilesAt(DefencePlaysPath);
@@ -183,6 +185,7 @@ public partial class PlaySelectionUIManager : Control
         {
             if (pm.PlayDirection == 1) team2Selection = rng.Next(0, DefencePlays.Length);
             if (pm.PlayDirection != 1) team2Selection = rng.Next(0, OffencePlays.Length);
+            GD.Print("AI selected play: " + team2Selection);
             LockTeamSelection(pm.PlayDirection != 1);
         }
     }
@@ -200,14 +203,17 @@ public partial class PlaySelectionUIManager : Control
     {
         base._Input(inEvent);
         if(!Visible) return;
-        if (inEvent.GetDevice() == team1InputID)
+        int deviceID = inEvent.GetDevice();
+        
+        if (deviceID == gm.playerInputTeam1[0].PlayerID || deviceID == 16)
         {
-            HandleInput(ref team1Selection, inEvent, inEvent.GetDevice());
+            if (deviceID == 16) deviceID = 0;
+            HandleInput(ref team1Selection, inEvent, deviceID);
         }
 
-        if (inEvent.GetDevice() == team2InputID)
+        if (deviceID == team2InputID)
         {
-            HandleInput(ref team2Selection, inEvent, inEvent.GetDevice());
+            HandleInput(ref team2Selection, inEvent, deviceID);
         }
 
         UpdateSelection();
@@ -227,6 +233,7 @@ public partial class PlaySelectionUIManager : Control
         
         if (inEvent.IsAction("ui_accept"))
         {
+            GD.Print("Selection Made by offence: " + isOffence);
             LockTeamSelection(isOffence);
         }
         // if (inEvent.IsAction("ui_cancel"))
@@ -346,7 +353,7 @@ public partial class PlaySelectionUIManager : Control
                 case InputEventJoypadMotion joyEvent:
                 {
                     if(((joyEvent.GetAxisValue() > 0 && (team + 1) % 3 != 0 &&
-                         !(isOnLastPage && team + 1 >= lastPageIndex)) ||
+                         !(isOnLastPage && team + 1 > lastPageIndex)) ||
                         (joyEvent.GetAxisValue() < 0 && team % 3 != 0)) && holdingMotion == false)
                     {
                         if(MathF.Abs(joyEvent.GetAxisValue()) > InputManager.JOYSTICKDEADZONE + .75f)
@@ -377,7 +384,7 @@ public partial class PlaySelectionUIManager : Control
 
                     if (inEvent.IsAction("move_right") && keyEvent.Pressed)
                     {
-                        if((team + 1) % 3 != 0 && !(isOnLastPage && team + 1 >= lastPageIndex))
+                        if((team + 1) % 3 != 0 && !(isOnLastPage && team + 1 > lastPageIndex))
                         {
                             team += 1;
                             UnlockTeamSelection(isOffence);
@@ -395,8 +402,8 @@ public partial class PlaySelectionUIManager : Control
             {
                 case InputEventJoypadMotion joyEvent:
                 {
-                    if(((joyEvent.GetAxisValue() > 0 && team + 3 < PLAYS_PERPAGE && !(isOnLastPage && team + 3 >= lastPageIndex)) ||
-                        (joyEvent.GetAxisValue() < 0 && team - 3 >= 0)) && holdingMotion == false)
+                    if(((joyEvent.GetAxisValue() > 0 && team + 3 < PLAYS_PERPAGE && !(isOnLastPage && team + 3 > lastPageIndex)) ||
+                        (joyEvent.GetAxisValue() < 0 && team - 3 > 0)) && holdingMotion == false)
                     {
                         if(MathF.Abs(joyEvent.GetAxisValue()) > InputManager.JOYSTICKDEADZONE + .75f)
                         {
@@ -417,7 +424,7 @@ public partial class PlaySelectionUIManager : Control
                 {
                     if (inEvent.IsAction("move_back") && keyEvent.Pressed)
                     {
-                        if(team + 3 < PLAYS_PERPAGE && !(isOnLastPage && team + 3 >= lastPageIndex))
+                        if(team + 3 < PLAYS_PERPAGE && !(isOnLastPage && team + 3 > lastPageIndex))
                         {
                             team += 3;
                             UnlockTeamSelection(isOffence);

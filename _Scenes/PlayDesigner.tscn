@@ -46,11 +46,11 @@ orientation = 1
 [node name="PlayDesignManager" type="Node3D" parent="." unique_id=506988200 node_paths=PackedStringArray("cursorIcon", "mainCamera", "sCamera")]
 script = ExtResource("1_o740h")
 playerPrefab = ExtResource("2_tifcr")
-cursorIcon = NodePath("../SelectionIcon")
 zonePrefab = ExtResource("3_kr0m8")
+playerTypes = Array[Resource]([ExtResource("3_bnbha"), ExtResource("4_kr0m8"), ExtResource("5_loc3g"), ExtResource("6_g4men"), ExtResource("7_m0da6")])
+cursorIcon = NodePath("../SelectionIcon")
 mainCamera = NodePath("../MainCam")
 sCamera = NodePath("../SubViewport")
-playerTypes = Array[Resource]([ExtResource("3_bnbha"), ExtResource("4_kr0m8"), ExtResource("5_loc3g"), ExtResource("6_g4men"), ExtResource("7_m0da6")])
 
 [node name="MainCam" type="Camera3D" parent="." unique_id=1736582222]
 transform = Transform3D(1.3113416e-07, 1, -4.371139e-08, 3.821371e-15, 4.371139e-08, 1, 1, -1.3113416e-07, 1.9106855e-15, 10, 10, 0)

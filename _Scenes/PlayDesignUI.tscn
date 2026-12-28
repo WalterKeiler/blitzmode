@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://lnxttgtpmkpu"]
+[gd_scene format=3 uid="uid://lnxttgtpmkpu"]
 
 [ext_resource type="Theme" uid="uid://b0ucpf0tv241a" path="res://Fonts/UITheme.tres" id="1_o2d43"]
 [ext_resource type="Script" uid="uid://c07wqc8q8hise" path="res://_Scripts/PlayDesigner/PDUIManager.cs" id="1_pct5s"]
@@ -15,7 +15,7 @@
 [ext_resource type="Script" uid="uid://cqrjcgw613gkm" path="res://_Scripts/PlayDesigner/PDZone.cs" id="11_anhj4"]
 [ext_resource type="Script" uid="uid://dm1bmkhrr40gx" path="res://_Scripts/PlayDesigner/PDBlitz.cs" id="12_4cm4h"]
 
-[node name="PDUI" type="Control" node_paths=PackedStringArray("selectRoute", "selectedPlayerUIOff", "selectBlitz", "selectZone", "selectedPlayerUIDef", "name")]
+[node name="PDUI" type="Control" unique_id=1653501431 node_paths=PackedStringArray("selectRoute", "selectedPlayerUIOff", "selectBlitz", "selectZone", "selectedPlayerUIDef")]
 visibility_layer = 3
 layout_mode = 3
 anchors_preset = 15
@@ -29,9 +29,8 @@ selectedPlayerUIOff = NodePath("SelectedPlayerUIOff")
 selectBlitz = NodePath("SelectedPlayerUIDef/Blitz")
 selectZone = NodePath("SelectedPlayerUIDef/Zone")
 selectedPlayerUIDef = NodePath("SelectedPlayerUIDef")
-name = NodePath("UISplit/Upper/Left/LineEdit")
 
-[node name="UISplit" type="VBoxContainer" parent="."]
+[node name="UISplit" type="VBoxContainer" parent="." unique_id=1797298160]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -39,14 +38,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Upper" type="HBoxContainer" parent="UISplit"]
+[node name="Upper" type="HBoxContainer" parent="UISplit" unique_id=1769954413]
 layout_mode = 2
 
-[node name="Left" type="VBoxContainer" parent="UISplit/Upper"]
+[node name="Left" type="VBoxContainer" parent="UISplit/Upper" unique_id=478924767]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="LineEdit" type="LineEdit" parent="UISplit/Upper/Left"]
+[node name="LineEdit" type="LineEdit" parent="UISplit/Upper/Left" unique_id=364688279]
 visibility_layer = 2
 custom_minimum_size = Vector2(175, 0)
 layout_mode = 2
@@ -55,7 +54,7 @@ placeholder_text = "Play Name"
 max_length = 17
 script = ExtResource("2_35btx")
 
-[node name="SavePlay" type="Button" parent="UISplit/Upper/Left"]
+[node name="SavePlay" type="Button" parent="UISplit/Upper/Left" unique_id=904489291]
 visibility_layer = 2
 layout_mode = 2
 size_flags_horizontal = 0
@@ -63,7 +62,7 @@ theme = ExtResource("1_o2d43")
 text = "Save Play"
 script = ExtResource("3_qmewk")
 
-[node name="Reset" type="Button" parent="UISplit/Upper/Left"]
+[node name="Reset" type="Button" parent="UISplit/Upper/Left" unique_id=1980909355]
 visibility_layer = 2
 layout_mode = 2
 size_flags_horizontal = 0
@@ -71,17 +70,17 @@ theme = ExtResource("1_o2d43")
 text = "Reset"
 script = ExtResource("5_qwvy6")
 
-[node name="Panel" type="Panel" parent="UISplit/Upper/Left"]
+[node name="Panel" type="Panel" parent="UISplit/Upper/Left" unique_id=713483158]
 custom_minimum_size = Vector2(100, 55)
 layout_mode = 2
 size_flags_horizontal = 0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="UISplit/Upper/Left/Panel"]
+[node name="VBoxContainer" type="VBoxContainer" parent="UISplit/Upper/Left/Panel" unique_id=909161842]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Offence" type="CheckBox" parent="UISplit/Upper/Left/Panel/VBoxContainer"]
+[node name="Offence" type="CheckBox" parent="UISplit/Upper/Left/Panel/VBoxContainer" unique_id=454278093]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 button_pressed = true
@@ -89,7 +88,7 @@ button_group = ExtResource("6_fek32")
 script = ExtResource("7_kgyuy")
 isOffence = true
 
-[node name="Label" type="Label" parent="UISplit/Upper/Left/Panel/VBoxContainer/Offence"]
+[node name="Label" type="Label" parent="UISplit/Upper/Left/Panel/VBoxContainer/Offence" unique_id=1589509100]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -102,13 +101,13 @@ grow_vertical = 2
 text = "Offence"
 label_settings = ExtResource("8_fek32")
 
-[node name="Defence" type="CheckBox" parent="UISplit/Upper/Left/Panel/VBoxContainer"]
+[node name="Defence" type="CheckBox" parent="UISplit/Upper/Left/Panel/VBoxContainer" unique_id=1455545897]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 button_group = ExtResource("6_fek32")
 script = ExtResource("7_kgyuy")
 
-[node name="Label" type="Label" parent="UISplit/Upper/Left/Panel/VBoxContainer/Defence"]
+[node name="Label" type="Label" parent="UISplit/Upper/Left/Panel/VBoxContainer/Defence" unique_id=756564788]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -121,18 +120,18 @@ grow_vertical = 2
 text = "Defence"
 label_settings = ExtResource("8_fek32")
 
-[node name="Right" type="Control" parent="UISplit/Upper"]
+[node name="Right" type="Control" parent="UISplit/Upper" unique_id=1013347305]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Middle" type="Control" parent="UISplit"]
+[node name="Middle" type="Control" parent="UISplit" unique_id=1799040635]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Lower" type="Control" parent="UISplit"]
+[node name="Lower" type="Control" parent="UISplit" unique_id=1033147587]
 layout_mode = 2
 
-[node name="SelectedPlayerUIOff" type="GridContainer" parent="."]
+[node name="SelectedPlayerUIOff" type="GridContainer" parent="." unique_id=12975056]
 visible = false
 visibility_layer = 2
 layout_mode = 0
@@ -140,12 +139,12 @@ offset_right = 40.0
 offset_bottom = 40.0
 columns = 3
 
-[node name="TL" type="PanelContainer" parent="SelectedPlayerUIOff"]
+[node name="TL" type="PanelContainer" parent="SelectedPlayerUIOff" unique_id=1736885088]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="Route" type="Button" parent="SelectedPlayerUIOff"]
+[node name="Route" type="Button" parent="SelectedPlayerUIOff" unique_id=1920365208]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -153,7 +152,7 @@ size_flags_horizontal = 0
 theme = ExtResource("1_o2d43")
 script = ExtResource("4_u78hh")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIOff/Route"]
+[node name="Label" type="Label" parent="SelectedPlayerUIOff/Route" unique_id=1469195279]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -165,12 +164,12 @@ text = "Route"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TR" type="PanelContainer" parent="SelectedPlayerUIOff"]
+[node name="TR" type="PanelContainer" parent="SelectedPlayerUIOff" unique_id=332977526]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="Reciver" type="Button" parent="SelectedPlayerUIOff"]
+[node name="Reciver" type="Button" parent="SelectedPlayerUIOff" unique_id=289053726]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -179,7 +178,7 @@ theme = ExtResource("1_o2d43")
 script = ExtResource("2_7llaf")
 playerType = 2
 
-[node name="Label" type="Label" parent="SelectedPlayerUIOff/Reciver"]
+[node name="Label" type="Label" parent="SelectedPlayerUIOff/Reciver" unique_id=1844931726]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -191,12 +190,12 @@ text = "Receiver"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MC" type="PanelContainer" parent="SelectedPlayerUIOff"]
+[node name="MC" type="PanelContainer" parent="SelectedPlayerUIOff" unique_id=1062924942]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="LineBacker" type="Button" parent="SelectedPlayerUIOff"]
+[node name="LineBacker" type="Button" parent="SelectedPlayerUIOff" unique_id=2063674116]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -204,7 +203,7 @@ size_flags_horizontal = 8
 theme = ExtResource("1_o2d43")
 script = ExtResource("2_7llaf")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIOff/LineBacker"]
+[node name="Label" type="Label" parent="SelectedPlayerUIOff/LineBacker" unique_id=182552711]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -216,12 +215,12 @@ text = "Linebacker"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LL" type="PanelContainer" parent="SelectedPlayerUIOff"]
+[node name="LL" type="PanelContainer" parent="SelectedPlayerUIOff" unique_id=319480662]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="Cancel" type="Button" parent="SelectedPlayerUIOff"]
+[node name="Cancel" type="Button" parent="SelectedPlayerUIOff" unique_id=1831789158]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -229,7 +228,7 @@ size_flags_horizontal = 8
 theme = ExtResource("1_o2d43")
 script = ExtResource("11_4cm4h")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIOff/Cancel"]
+[node name="Label" type="Label" parent="SelectedPlayerUIOff/Cancel" unique_id=1005985429]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -241,12 +240,12 @@ text = "Cancel"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LR" type="PanelContainer" parent="SelectedPlayerUIOff"]
+[node name="LR" type="PanelContainer" parent="SelectedPlayerUIOff" unique_id=389076936]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="SelectedPlayerUIDef" type="GridContainer" parent="."]
+[node name="SelectedPlayerUIDef" type="GridContainer" parent="." unique_id=291418302]
 visible = false
 visibility_layer = 2
 layout_mode = 0
@@ -254,7 +253,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 columns = 3
 
-[node name="Cancel" type="Button" parent="SelectedPlayerUIDef"]
+[node name="Cancel" type="Button" parent="SelectedPlayerUIDef" unique_id=943678602]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -262,7 +261,7 @@ size_flags_horizontal = 8
 theme = ExtResource("1_o2d43")
 script = ExtResource("11_4cm4h")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIDef/Cancel"]
+[node name="Label" type="Label" parent="SelectedPlayerUIDef/Cancel" unique_id=1259075629]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -274,7 +273,7 @@ text = "Cancel"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Zone" type="Button" parent="SelectedPlayerUIDef"]
+[node name="Zone" type="Button" parent="SelectedPlayerUIDef" unique_id=1453710518]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -282,7 +281,7 @@ size_flags_horizontal = 0
 theme = ExtResource("1_o2d43")
 script = ExtResource("11_anhj4")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIDef/Zone"]
+[node name="Label" type="Label" parent="SelectedPlayerUIDef/Zone" unique_id=47999577]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -294,12 +293,12 @@ text = "Zone"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TR" type="PanelContainer" parent="SelectedPlayerUIDef"]
+[node name="TR" type="PanelContainer" parent="SelectedPlayerUIDef" unique_id=625178329]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="Safety" type="Button" parent="SelectedPlayerUIDef"]
+[node name="Safety" type="Button" parent="SelectedPlayerUIDef" unique_id=41607375]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -308,7 +307,7 @@ theme = ExtResource("1_o2d43")
 script = ExtResource("2_7llaf")
 playerType = 4
 
-[node name="Label" type="Label" parent="SelectedPlayerUIDef/Safety"]
+[node name="Label" type="Label" parent="SelectedPlayerUIDef/Safety" unique_id=1049652022]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -320,12 +319,12 @@ text = "Safety"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MC" type="PanelContainer" parent="SelectedPlayerUIDef"]
+[node name="MC" type="PanelContainer" parent="SelectedPlayerUIDef" unique_id=498314227]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="LineBacker" type="Button" parent="SelectedPlayerUIDef"]
+[node name="LineBacker" type="Button" parent="SelectedPlayerUIDef" unique_id=741996340]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -334,7 +333,7 @@ theme = ExtResource("1_o2d43")
 script = ExtResource("2_7llaf")
 playerType = 3
 
-[node name="Label" type="Label" parent="SelectedPlayerUIDef/LineBacker"]
+[node name="Label" type="Label" parent="SelectedPlayerUIDef/LineBacker" unique_id=964171899]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -346,12 +345,12 @@ text = "Linebacker"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LL" type="PanelContainer" parent="SelectedPlayerUIDef"]
+[node name="LL" type="PanelContainer" parent="SelectedPlayerUIDef" unique_id=348403486]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="Blitz" type="Button" parent="SelectedPlayerUIDef"]
+[node name="Blitz" type="Button" parent="SelectedPlayerUIDef" unique_id=621117057]
 visibility_layer = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
@@ -359,7 +358,7 @@ size_flags_horizontal = 0
 theme = ExtResource("1_o2d43")
 script = ExtResource("12_4cm4h")
 
-[node name="Label" type="Label" parent="SelectedPlayerUIDef/Blitz"]
+[node name="Label" type="Label" parent="SelectedPlayerUIDef/Blitz" unique_id=1364286926]
 visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
@@ -371,15 +370,15 @@ text = "Blitz"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LR" type="PanelContainer" parent="SelectedPlayerUIDef"]
+[node name="LR" type="PanelContainer" parent="SelectedPlayerUIDef" unique_id=322575715]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 
-[node name="RouteManager" type="Node" parent="."]
+[node name="RouteManager" type="Node" parent="." unique_id=213671542]
 script = ExtResource("5_qmewk")
 
-[node name="Line2D" type="Line2D" parent="RouteManager"]
+[node name="Line2D" type="Line2D" parent="RouteManager" unique_id=1163752544]
 visible = false
 z_index = -1
 points = PackedVector2Array(0, 0, 82, 64, 249, 413, 669, 144, 813, 460, 823, 455, 818, 469, 803, 465, 823, 455)

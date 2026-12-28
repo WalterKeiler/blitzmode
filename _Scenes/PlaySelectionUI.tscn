@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://da44s0i0rtv5k"]
+[gd_scene format=3 uid="uid://da44s0i0rtv5k"]
 
 [ext_resource type="PackedScene" uid="uid://sg8pqaimncg0" path="res://_Scenes/PlayUI.tscn" id="1_6vphr"]
 [ext_resource type="Script" uid="uid://c881t8pckhcgt" path="res://_Scripts/PlaySelection/PlaySelectionUIManager.cs" id="1_7566c"]
@@ -31,7 +31,7 @@ border_blend = true
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1xvwf"]
 bg_color = Color(0.15007517, 0.15007517, 0.15007511, 1)
 
-[node name="PlaySelectionUI" type="Control" node_paths=PackedStringArray("team1Plays", "team2Plays", "team1SelectionIndicator", "team2SelectionIndicator", "yardDownText", "quarterText", "timeInQuarterText", "selectionTimerText", "team1PageText", "team2PageText", "team1ScoreText", "team2ScoreText")]
+[node name="PlaySelectionUI" type="Control" unique_id=1178918318 node_paths=PackedStringArray("team1Plays", "team2Plays", "team1SelectionIndicator", "team2SelectionIndicator", "yardDownText", "quarterText", "timeInQuarterText", "selectionTimerText", "team1PageText", "team2PageText", "team1ScoreText", "team2ScoreText")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -54,7 +54,7 @@ team2ScoreText = NodePath("VBoxContainer/Header/HBoxContainer/Team2/VBoxContaine
 OffencePlaysPath = "res://Resources/Plays/Offence/"
 DefencePlaysPath = "res://Resources/Plays/Defence/"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1685995988]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -62,12 +62,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Header" type="Panel" parent="VBoxContainer"]
+[node name="Header" type="Panel" parent="VBoxContainer" unique_id=580207535]
 custom_minimum_size = Vector2(0, 225)
 layout_mode = 2
 size_flags_vertical = 0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Header"]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Header" unique_id=477192803]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -77,20 +77,20 @@ offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Team1" type="HBoxContainer" parent="VBoxContainer/Header/HBoxContainer"]
+[node name="Team1" type="HBoxContainer" parent="VBoxContainer/Header/HBoxContainer" unique_id=2084194315]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/HBoxContainer/Team1"]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/HBoxContainer/Team1" unique_id=800226320]
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_1xvwf")
 stretch_mode = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer/Team1"]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer/Team1" unique_id=396326559]
 layout_mode = 2
 
-[node name="Team1Score" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team1/VBoxContainer"]
+[node name="Team1Score" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team1/VBoxContainer" unique_id=1073322566]
 custom_minimum_size = Vector2(180, 0)
 layout_mode = 2
 size_flags_vertical = 2
@@ -100,7 +100,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="PageNumTeam1" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team1/VBoxContainer"]
+[node name="PageNumTeam1" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team1/VBoxContainer" unique_id=1594354643]
 layout_mode = 2
 size_flags_vertical = 8
 text = "Page 1"
@@ -108,10 +108,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="GameInfo" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer"]
+[node name="GameInfo" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer" unique_id=2018454351]
 layout_mode = 2
 
-[node name="Yard and Down" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo"]
+[node name="Yard and Down" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo" unique_id=1162276350]
 layout_mode = 2
 text = "1st & 30 on The 50"
 label_settings = ExtResource("4_ul1af")
@@ -119,7 +119,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Quarter" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo"]
+[node name="Quarter" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo" unique_id=1853901403]
 layout_mode = 2
 text = "1st Quarter"
 label_settings = ExtResource("4_ul1af")
@@ -127,7 +127,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Time in Quarter" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo"]
+[node name="Time in Quarter" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo" unique_id=1402893784]
 layout_mode = 2
 text = "1:43"
 label_settings = ExtResource("4_ul1af")
@@ -135,7 +135,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Time To Pick" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo"]
+[node name="Time To Pick" type="Label" parent="VBoxContainer/Header/HBoxContainer/GameInfo" unique_id=771977834]
 layout_mode = 2
 text = "30"
 label_settings = ExtResource("4_ul1af")
@@ -143,14 +143,14 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Team2" type="HBoxContainer" parent="VBoxContainer/Header/HBoxContainer"]
+[node name="Team2" type="HBoxContainer" parent="VBoxContainer/Header/HBoxContainer" unique_id=1256455536]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer/Team2"]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Header/HBoxContainer/Team2" unique_id=879908180]
 layout_mode = 2
 
-[node name="Team2Score" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team2/VBoxContainer"]
+[node name="Team2Score" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team2/VBoxContainer" unique_id=437388222]
 custom_minimum_size = Vector2(180, 0)
 layout_mode = 2
 size_flags_vertical = 2
@@ -160,7 +160,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="PageNumTeam2" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team2/VBoxContainer"]
+[node name="PageNumTeam2" type="Label" parent="VBoxContainer/Header/HBoxContainer/Team2/VBoxContainer" unique_id=590743076]
 layout_mode = 2
 size_flags_vertical = 8
 text = "Page 1"
@@ -168,93 +168,93 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/HBoxContainer/Team2"]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Header/HBoxContainer/Team2" unique_id=1487543636]
 layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2_1xvwf")
 stretch_mode = 3
 
-[node name="Plays" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Plays" type="HBoxContainer" parent="VBoxContainer" unique_id=100653747]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Split2" type="Panel" parent="VBoxContainer/Plays"]
+[node name="Split2" type="Panel" parent="VBoxContainer/Plays" unique_id=1436434672]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="PlaysTeam1" type="GridContainer" parent="VBoxContainer/Plays"]
+[node name="PlaysTeam1" type="GridContainer" parent="VBoxContainer/Plays" unique_id=1083414454]
 layout_mode = 2
 size_flags_horizontal = 3
 columns = 3
 
-[node name="Play" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=140799338 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play2" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play2" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1999859220 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play3" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play3" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1627971457 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play4" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play4" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1980617741 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play5" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play5" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1399032157 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play6" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play6" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1811686475 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play7" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play7" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1498533115 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play8" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play8" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1908136062 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play9" parent="VBoxContainer/Plays/PlaysTeam1" instance=ExtResource("1_6vphr")]
+[node name="Play9" parent="VBoxContainer/Plays/PlaysTeam1" unique_id=1389594875 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Split" type="Panel" parent="VBoxContainer/Plays"]
+[node name="Split" type="Panel" parent="VBoxContainer/Plays" unique_id=1770396638]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="PlaysTeam2" type="GridContainer" parent="VBoxContainer/Plays"]
+[node name="PlaysTeam2" type="GridContainer" parent="VBoxContainer/Plays" unique_id=2019351266]
 layout_mode = 2
 size_flags_horizontal = 3
 columns = 3
 
-[node name="Play" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=1609721102 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play2" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play2" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=503744984 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play3" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play3" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=1291308677 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play4" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play4" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=1188794240 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play5" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play5" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=661339155 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play6" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play6" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=649825311 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play7" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play7" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=12724013 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play8" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play8" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=1096676148 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Play9" parent="VBoxContainer/Plays/PlaysTeam2" instance=ExtResource("1_6vphr")]
+[node name="Play9" parent="VBoxContainer/Plays/PlaysTeam2" unique_id=91700195 instance=ExtResource("1_6vphr")]
 layout_mode = 2
 
-[node name="Split3" type="Panel" parent="VBoxContainer/Plays"]
+[node name="Split3" type="Panel" parent="VBoxContainer/Plays" unique_id=1367762148]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
 
-[node name="SelectionTeam1" type="Panel" parent="."]
+[node name="SelectionTeam1" type="Panel" parent="." unique_id=297500977]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -263,7 +263,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_7566c")
 
-[node name="SelectionTeam2" type="Panel" parent="."]
+[node name="SelectionTeam2" type="Panel" parent="." unique_id=658608982]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -272,7 +272,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_kjch2")
 
-[node name="Backer" type="Panel" parent="."]
+[node name="Backer" type="Panel" parent="." unique_id=892470224]
 show_behind_parent = true
 layout_mode = 1
 anchors_preset = 15

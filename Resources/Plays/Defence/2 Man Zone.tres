@@ -1,10 +1,10 @@
-[gd_resource type="Resource" script_class="Play" format=4]
+[gd_resource type="Resource" format=4 uid="uid://bn3kbqyohb27p"]
 
-[ext_resource type="Resource" path="res://Resources/Stats/Players/DLinebacker.tres" id="1_bk1js"]
-[ext_resource type="Script" path="res://_Scripts/Resources/PlayerDataDefence.cs" id="2_nrhpc"]
-[ext_resource type="Resource" path="res://Resources/Stats/Players/Safety.tres" id="3_7hkj2"]
-[ext_resource type="Script" path="res://_Scripts/Resources/Zone.cs" id="4_he6cf"]
-[ext_resource type="Script" path="res://_Scripts/Resources/Play.cs" id="5_2dt2s"]
+[ext_resource type="Resource" uid="uid://duahorhpdwoe1" path="res://Resources/Stats/Players/DLinebacker.tres" id="1_bk1js"]
+[ext_resource type="Script" uid="uid://c53peuqjd114t" path="res://_Scripts/Resources/PlayerDataDefence.cs" id="2_nrhpc"]
+[ext_resource type="Resource" uid="uid://blpydpdwlcl2a" path="res://Resources/Stats/Players/Safety.tres" id="3_7hkj2"]
+[ext_resource type="Script" uid="uid://b2t5xsiw63gd7" path="res://_Scripts/Resources/Zone.cs" id="4_he6cf"]
+[ext_resource type="Script" uid="uid://dcvk4jwtiq13o" path="res://_Scripts/Resources/Play.cs" id="5_2dt2s"]
 
 [sub_resource type="Resource" id="Resource_gpm6a"]
 script = ExtResource("2_nrhpc")

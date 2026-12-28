@@ -1,4 +1,4 @@
-[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://du8aqcxf77afe"]
+[gd_resource type="LabelSettings" format=3 uid="uid://du8aqcxf77afe"]
 
 [ext_resource type="FontFile" uid="uid://bx8fbr4nisvkq" path="res://Fonts/Doto,JetBrains_Mono/JetBrains_Mono/static/JetBrainsMono-ExtraBold.ttf" id="1_1tcx0"]
 

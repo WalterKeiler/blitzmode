@@ -28,13 +28,13 @@ public partial class InputManager : Node
 	{
 		base._EnterTree();
 		PlayManager.InitPlay += Start;
-		PlayManager.EndPlay -= Stop;
+		PlayManager.EndPlay += Stop;
 	}
 
 	public override void _ExitTree()
 	{
 		base._ExitTree();
-		PlayManager.InitPlay += Start;
+		PlayManager.InitPlay -= Start;
 		PlayManager.EndPlay -= Stop;
 	}
 

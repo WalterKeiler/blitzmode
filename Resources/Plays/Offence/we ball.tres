@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Play" format=4 uid="uid://cnxxh843xmo8m"]
+[gd_resource type="Resource" format=4 uid="uid://cnxxh843xmo8m"]
 
 [ext_resource type="Resource" uid="uid://dub6i7p5ohdk7" path="res://Resources/Stats/Players/Quarterback.tres" id="1_qo3kr"]
 [ext_resource type="Script" uid="uid://dys3y3oj7sr6d" path="res://_Scripts/Resources/PlayerDataOffence.cs" id="2_6vc3p"]

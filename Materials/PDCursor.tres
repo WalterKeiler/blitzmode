@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://bfbcgudrdtuyh"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bfbcgudrdtuyh"]
 
 [ext_resource type="Shader" uid="uid://c60bnyclatswx" path="res://Shaders/PlayDrawPlayer.gdshader" id="1_pu6mn"]
 

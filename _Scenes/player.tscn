@@ -29,10 +29,10 @@ axis_lock_angular_x = true
 axis_lock_angular_y = true
 axis_lock_angular_z = true
 script = ExtResource("1_areti")
-aiManager = NodePath("AIManager")
-mesh = NodePath("MeshInstance3D")
 mat = SubResource("StandardMaterial3D_ai2fj")
 debugMode = true
+aiManager = NodePath("AIManager")
+mesh = NodePath("MeshInstance3D")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2051935441]
 material_override = ExtResource("2_tyapl")

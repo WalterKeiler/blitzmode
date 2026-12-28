@@ -1,6 +1,6 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://dhtn72rhpcofd"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dhtn72rhpcofd"]
 
-[ext_resource type="Shader" path="res://Shaders/PlayerMat.gdshader" id="1_0ghcb"]
+[ext_resource type="Shader" uid="uid://dv3jtyuxek663" path="res://Shaders/PlayerMat.gdshader" id="1_0ghcb"]
 
 [resource]
 render_priority = 0

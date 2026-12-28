@@ -242,7 +242,7 @@ public partial class Ball : RigidBody3D
     void Move(double delta)
     {
         Vector3 moveDirection = CalculateBallDirection(delta);
-        GD.Print(delta);
+        //GD.Print(delta);
         float s = isSnap ? ballSpeed / 2 : ballSpeed;
         if(GlobalPosition.Y >= .15f)
         {

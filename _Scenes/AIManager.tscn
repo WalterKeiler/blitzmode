@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://bph8u704hl88n"]
+[gd_scene format=3 uid="uid://bph8u704hl88n"]
 
-[ext_resource type="Script" path="res://_Scripts/AIManager.cs" id="1_3xwfm"]
+[ext_resource type="Script" uid="uid://b64pq7lfk5i6b" path="res://_Scripts/AIManager.cs" id="1_3xwfm"]
 
-[node name="AIManager" type="Node"]
+[node name="AIManager" type="Node" unique_id=1810325668]
 script = ExtResource("1_3xwfm")

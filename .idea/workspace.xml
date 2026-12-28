@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="49690910-3838-4cdf-ad7d-13f1e6b0f509" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/indexLayout.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/projectSettingsUpdater.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BlitzMode.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/BlitzMode.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BlitzMode.csproj.old" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/BlitzMode.csproj.old.1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/BlitzMode.sln" beforeDir="false" afterPath="$PROJECT_DIR$/BlitzMode.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BlitzMode.sln.DotSettings.user" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Fonts/PlaySelectionTitle.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Fonts/PlaySelectionTitle.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Fonts/PlayUI.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Fonts/PlayUI.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Fonts/ScoreboardText.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Fonts/ScoreboardText.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Fonts/UITheme.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Fonts/UITheme.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/FeildMaterial.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/FeildMaterial.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/PDCursor.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/PDCursor.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/PDZone.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/PDZone.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/PlayDesignPlayer.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/PlayDesignPlayer.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/PlayerMat.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/PlayerMat.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Materials/Sprites/UIElement1.png.import" beforeDir="false" afterPath="$PROJECT_DIR$/Materials/Sprites/UIElement1.png.import" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Models/FootBall.obj.import" beforeDir="false" afterPath="$PROJECT_DIR$/Models/FootBall.obj.import" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/ChangePlayer.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/ChangePlayer.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/Dive.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/Dive.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/Jump.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/Jump.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/SpinMove.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/SpinMove.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/Sprint.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/Sprint.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/StiffArm.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/StiffArm.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/Tackle.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/Tackle.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Input/Throw.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Input/Throw.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Defence/2 Man Plitz.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Defence/2 Man Plitz.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Defence/2 Man Zone.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Defence/2 Man Zone.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Defence/All Out Blitz.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Defence/All Out Blitz.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Defence/ManToMan.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Defence/ManToMan.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Kickoff.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Kickoff.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Offence/Blizzard.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Offence/Blizzard.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Offence/Saquon Up The Middle.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Offence/Saquon Up The Middle.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Offence/big mesh.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Offence/big mesh.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Offence/the smash.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Offence/the smash.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Plays/Offence/we ball.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Plays/Offence/we ball.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Players/DLinebacker.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Players/DLinebacker.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Players/OLinebacker.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Players/OLinebacker.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Players/Quarterback.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Players/Quarterback.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Players/Safety.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Players/Safety.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Players/WideReceiver.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Players/WideReceiver.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Teams/Birds.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Teams/Birds.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Resources/Stats/Teams/Mamals.tres" beforeDir="false" afterPath="$PROJECT_DIR$/Resources/Stats/Teams/Mamals.tres" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/AIManager.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/AIManager.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/Field.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/Field.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/InputManager.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/InputManager.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PDZone.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PDZone.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlayDesignPlayer.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlayDesignPlayer.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlayDesignUI.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlayDesignUI.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlayDesigner.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlayDesigner.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlayHUD.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlayHUD.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlaySelectionUI.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlaySelectionUI.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/PlayUI.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/PlayUI.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/player.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/player.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Scenes/throw_test.tscn" beforeDir="false" afterPath="$PROJECT_DIR$/_Scenes/throw_test.tscn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/icon.svg.import" beforeDir="false" afterPath="$PROJECT_DIR$/icon.svg.import" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/_Scripts/InputCombo.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000002796" />
+      <entry key="S10" value="1.000000528717348" />
+      <entry key="S30" value="1.0080861387069115" />
+      <entry key="S60" value="1.0899229598429205" />
+      <entry key="M2" value="1.2998715722487222" />
+      <entry key="M5" value="1.617695046612589" />
+      <entry key="M10" value="1.7859357776641733" />
+      <entry key="M15" value="1.8516438989805175" />
+      <entry key="M30" value="1.9228455444875472" />
+      <entry key="H1" value="1.9606485020482505" />
+      <entry key="H2" value="1.9801267785589016" />
+      <entry key="H4" value="1.990013524432319" />
+      <entry key="D1" value="1.9983286191645662" />
+      <entry key="W1" value="1.9997610601005888" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633915" />
+      <entry key="S2" value="0.995504677670617" />
+      <entry key="S5" value="0.998199440286903" />
+      <entry key="S10" value="0.99909983661548" />
+      <entry key="S30" value="1.0077518884616308" />
+      <entry key="S60" value="1.0895839206528064" />
+      <entry key="M2" value="1.2994814028162065" />
+      <entry key="M5" value="1.6174053187859039" />
+      <entry key="M10" value="1.7857555303110093" />
+      <entry key="M15" value="1.851514520547036" />
+      <entry key="M30" value="1.922775863182801" />
+      <entry key="H1" value="1.9606123361414578" />
+      <entry key="H2" value="1.9801083541770828" />
+      <entry key="H4" value="1.9900042255900552" />
+      <entry key="D1" value="1.9983270572113436" />
+      <entry key="W1" value="1.9997608366654964" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O3nieLaUQYCf9NmTAXi1fVApo0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    ".NET Executable.Player.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/walterkeiler/Godot/blitzmode",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "rider.solution.caches.last.open.build": "RD-263.9005.99",
+    "rider.solution.caches.last.open.time": "1798381460158"
+  }
+}]]></component>
+  <component name="RunManager" selected=".NET Executable.Player">
+    <configuration name="Debug GDScript (Running session)" type="GDSCRIPT_DEBUG_RUN_CONFIGURATION" factoryName="GdScriptRunFactory">
+      <option name="json" value="{&#10;  // Launch: &quot;Launch a new instance of the game&quot;,&#10;  // Attach: &quot;Attach to an already running game, which was started from the Godot Editor&quot;&#10;  &quot;request&quot; : &quot;Attach&quot;,&#10;  &quot;debugServer&quot; : 6006, // port should match the Debug Adapter port in the Godot Editor project settings.&#10;  &quot;scene&quot; : &quot;main&quot;, // main, current, res://path/to/file.tscn&#10;  &#10;  // &quot;playArgs&quot; : [ &quot;--editor&quot; ], // debugging a tool script&#10;  // &quot;playArgs&quot;: [&quot;--debug-collisions&quot;,&quot;--debug-navigation&quot;], // different options&#10;  &#10;  // one click deploy and debug via Godot Editor:&#10;  // &quot;platform&quot;: &quot;Android&quot;, // including Android, iOS, Web and W4 consoles&#10;  // &quot;device&quot;: &quot;0&quot;, // index of the device of a &quot;platform&quot; type&#10;}" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Player (Current Scene, GDScript)" type="GDSCRIPT_DEBUG_RUN_CONFIGURATION" factoryName="GdScriptRunFactory">
+      <option name="json" value="{&#10;  // Launch: &quot;Launch a new instance of the game&quot;,&#10;  // Attach: &quot;Attach to an already running game, which was started from the Godot Editor&quot;&#10;  &quot;request&quot; : &quot;Launch&quot;,&#10;  &quot;debugServer&quot; : 6006, // port should match the Debug Adapter port in the Godot Editor project settings.&#10;  &quot;scene&quot; : &quot;current&quot;, // main, current, res://path/to/file.tscn&#10;  &#10;  // &quot;playArgs&quot; : [ &quot;--editor&quot; ], // debugging a tool script&#10;  // &quot;playArgs&quot;: [&quot;--debug-collisions&quot;,&quot;--debug-navigation&quot;], // different options&#10;  &#10;  // one click deploy and debug via Godot Editor:&#10;  // &quot;platform&quot;: &quot;Android&quot;, // including Android, iOS, Web and W4 consoles&#10;  // &quot;device&quot;: &quot;0&quot;, // index of the device of a &quot;platform&quot; type&#10;}" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Player (GDScript)" type="GDSCRIPT_DEBUG_RUN_CONFIGURATION" factoryName="GdScriptRunFactory">
+      <option name="json" value="{&#10;  // Launch: &quot;Launch a new instance of the game&quot;,&#10;  // Attach: &quot;Attach to an already running game, which was started from the Godot Editor&quot;&#10;  &quot;request&quot; : &quot;Launch&quot;,&#10;  &quot;debugServer&quot; : 6006, // port should match the Debug Adapter port in the Godot Editor project settings.&#10;  &quot;scene&quot; : &quot;main&quot;, // main, current, res://path/to/file.tscn&#10;  &#10;  // &quot;playArgs&quot; : [ &quot;--editor&quot; ], // debugging a tool script&#10;  // &quot;playArgs&quot;: [&quot;--debug-collisions&quot;,&quot;--debug-navigation&quot;], // different options&#10;  &#10;  // one click deploy and debug via Godot Editor:&#10;  // &quot;platform&quot;: &quot;Android&quot;, // including Android, iOS, Web and W4 consoles&#10;  // &quot;device&quot;: &quot;0&quot;, // index of the device of a &quot;platform&quot; type&#10;}" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Editor" type="RunExe" factoryName=".NET Executable">
+      <option name="EXE_PATH" value="/private/var/folders/th/9l2wyyjs2s73xn9tgj9qvrth0000gn/T/AppTranslocation/748C026C-9BBD-4CC6-90D8-25B2266AE430/d/Godot_mono.app/Contents/MacOS/Godot" />
+      <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot; --editor" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="RUNTIME_TYPE" value="coreclr" />
+      <method v="2">
+        <option name="Build Solution" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Player" type="RunExe" factoryName=".NET Executable">
+      <option name="EXE_PATH" value="/private/var/folders/th/9l2wyyjs2s73xn9tgj9qvrth0000gn/T/AppTranslocation/748C026C-9BBD-4CC6-90D8-25B2266AE430/d/Godot_mono.app/Contents/MacOS/Godot" />
+      <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="RUNTIME_TYPE" value="coreclr" />
+      <method v="2">
+        <option name="Build Solution" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Editor" type="RunNativeExe" factoryName="Native Executable">
+      <option name="EXE_PATH" value="/private/var/folders/th/9l2wyyjs2s73xn9tgj9qvrth0000gn/T/AppTranslocation/748C026C-9BBD-4CC6-90D8-25B2266AE430/d/Godot_mono.app/Contents/MacOS/Godot" />
+      <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot; --editor" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="49690910-3838-4cdf-ad7d-13f1e6b0f509" name="Changes" comment="" />
+      <created>1798381249062</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798381249062</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

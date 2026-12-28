@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://d1scmny0qfd4e"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d1scmny0qfd4e"]
 
 [ext_resource type="Shader" uid="uid://2uawl3ou4vmt" path="res://Shaders/PDZone.gdshader" id="1_wq3qw"]
 
